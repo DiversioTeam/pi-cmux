@@ -1,4 +1,4 @@
-import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
+import type { PiExtensionAPI } from "./pi.js";
 
 import { execCmux } from "./cmux.js";
 
@@ -16,7 +16,7 @@ export interface OpenWorkspaceOptions {
  * all need to duplicate that detail.
  */
 export async function openWorkspace(
-  pi: ExtensionAPI,
+  pi: PiExtensionAPI,
   options: OpenWorkspaceOptions,
 ): Promise<{ ok: true; workspaceRef: string } | { ok: false; error: string }> {
   const args: string[] = ["new-workspace", "--cwd", options.cwd, "--command", options.command];
