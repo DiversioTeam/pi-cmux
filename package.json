@@ -17,11 +17,7 @@
     "build": "tsc",
     "prepublishOnly": "npm run build"
   },
-  "peerDependencies": {
-    "@mariozechner/pi-coding-agent": "*"
-  },
   "devDependencies": {
-    "@mariozechner/pi-coding-agent": "^0.73.1",
     "@types/node": "^24.10.0",
     "typescript": "^5.8.0"
   },

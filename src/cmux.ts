@@ -1,4 +1,4 @@
-import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
+import type { PiExtensionAPI } from "./pi.js";
 
 /**
  * Default timeout for one cmux CLI round-trip.
@@ -62,7 +62,7 @@ export function isInsideCmux(): boolean {
  *   to audit
  */
 export async function execCmux(
-  pi: ExtensionAPI,
+  pi: PiExtensionAPI,
   args: string[],
   timeout = CMUX_TIMEOUT_MS,
 ): Promise<CmuxExecResult> {
@@ -102,7 +102,7 @@ export async function execCmux(
  * live parent surface rather than re-deriving that information themselves.
  */
 export async function identifyCaller(
-  pi: ExtensionAPI,
+  pi: PiExtensionAPI,
 ): Promise<{ ok: true; caller: CmuxCallerInfo } | { ok: false; error: string }> {
   const result = await execCmux(pi, ["--json", "identify"]);
   if (!result.ok) {

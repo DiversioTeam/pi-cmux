@@ -21,8 +21,8 @@ src/
 
 ## Dependencies
 
-- peer: @mariozechner/pi-coding-agent (for ExtensionAPI type only)
-- dev: @mariozechner/pi-coding-agent, @types/node, typescript
+- runtime/peer: none; Pi compatibility is structural through `PiExtensionAPI`
+- dev: @types/node, typescript
 
 ## Commands
 

@@ -1,4 +1,4 @@
-import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
+import type { PiExtensionAPI } from "./pi.js";
 
 import { execCmux, identifyCaller } from "./cmux.js";
 
@@ -44,7 +44,7 @@ function delay(ms: number): Promise<void> {
  * command.
  */
 export async function openSplit(
-  pi: ExtensionAPI,
+  pi: PiExtensionAPI,
   direction: SplitDirection,
   command: string,
 ): Promise<{ ok: true } | { ok: false; error: string }> {

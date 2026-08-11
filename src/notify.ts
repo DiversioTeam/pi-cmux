@@ -1,4 +1,4 @@
-import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
+import type { PiExtensionAPI } from "./pi.js";
 
 import { CMUX_TIMEOUT_MS, execCmux } from "./cmux.js";
 
@@ -10,7 +10,7 @@ import { CMUX_TIMEOUT_MS, execCmux } from "./cmux.js";
  * *what* it should say.
  */
 export async function notify(
-  pi: ExtensionAPI,
+  pi: PiExtensionAPI,
   title: string,
   subtitle: string,
   body: string,

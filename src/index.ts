@@ -23,4 +23,5 @@ export {
 export { shellEscape } from "./escape.js";
 export { openSplit, SPLIT_BOOT_DELAY_MS, type SplitDirection } from "./split.js";
 export { notify } from "./notify.js";
+export type { PiExecOptions, PiExecResult, PiExtensionAPI } from "./pi.js";
 export { openWorkspace, type OpenWorkspaceOptions } from "./workspace.js";
