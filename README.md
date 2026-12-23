@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/assets/pi-cmux-logo.png" alt="pi-cmux logo" width="180" />
+</p>
+
 # @diversio/pi-cmux
 
 [![CI](https://github.com/DiversioTeam/pi-cmux/actions/workflows/ci.yml/badge.svg)](https://github.com/DiversioTeam/pi-cmux/actions/workflows/ci.yml)
